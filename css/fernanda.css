@@ -595,3 +595,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 .hero-valores:hover { background: var(--ouro); color: var(--preto); }
 @media (min-width: 900px) { .hero-base { flex-wrap: wrap; grid-auto-flow: unset; display: flex; } .hero-sub { flex-basis: 100%; } }
+
+/* visualizações de cada publi */
+.item-info { display: flex; align-items: baseline; gap: .4em; margin: 0 0 .6rem; font-size: .86rem; color: var(--cinza, #a59d92); }
+.item-info strong { font-family: var(--serifa-arroba); font-weight: 400; font-size: 1.5rem; line-height: 1; color: var(--ouro); }
+.item-info span { margin-left: auto; font-size: .78rem; color: var(--creme); opacity: .8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 48%; }

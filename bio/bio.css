@@ -219,3 +219,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .solto--fisica { pointer-events: none; }
 .solto--fisica .peca { cursor: default; }
 .js .solto:not(.solto--fisica) { position: absolute; visibility: hidden; }
+
+/* sem setas nos links; botão principal leva para a landing page */
+.link { padding-right: 1.25rem; }
+.link--site { background: linear-gradient(135deg, #f6e3bd, #d2aa6c); border-color: transparent; padding-top: 1.05rem; padding-bottom: 1.05rem; }
+.link--site .link-t { font-size: 1.12rem; }
