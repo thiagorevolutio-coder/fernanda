@@ -600,3 +600,23 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .item-info { display: flex; align-items: baseline; gap: .4em; margin: 0 0 .6rem; font-size: .86rem; color: var(--cinza, #a59d92); }
 .item-info strong { font-family: var(--serifa-arroba); font-weight: 400; font-size: 1.5rem; line-height: 1; color: var(--ouro); }
 .item-info span { margin-left: auto; font-size: .78rem; color: var(--creme); opacity: .8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 48%; }
+
+/* botão redondo de WhatsApp no pé de cada plano, já com a mensagem do formato */
+.grade .plano { display: flex; flex-direction: column; }
+.plano-zap {
+  margin-top: auto; padding-top: 1.5rem;
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  color: var(--preto);
+}
+.plano-zap-t { font-size: .78rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
+.plano-zap-b {
+  flex: none; width: 58px; height: 58px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--preto); color: var(--ouro);
+  box-shadow: 0 0 0 1.5px var(--ouro-2), 0 0 0 6px rgba(185, 143, 82, .16), 0 14px 22px -12px rgba(11, 10, 9, .7);
+  transition: transform .45s cubic-bezier(.2, .7, .1, 1), background .3s, color .3s;
+}
+.plano-zap-b svg { width: 27px; height: 27px; }
+.plano-zap:hover .plano-zap-b { transform: scale(1.08) rotate(-8deg); background: linear-gradient(135deg, #f6e3bd, #d2aa6c); color: var(--preto); }
+.plano-zap:active .plano-zap-b { transform: scale(.94); }
+@media (prefers-reduced-motion: reduce) { .plano-zap-b { transition: none; } }
