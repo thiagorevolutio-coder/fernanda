@@ -568,3 +568,30 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .grade { gap: 18px; }
   .carro-dica { display: none; }
 }
+
+/* ---------- planos em destaque: cartões claros sobre o fundo preto ---------- */
+.grade .plano {
+  background: linear-gradient(170deg, #fffdf8 0%, var(--papel) 100%);
+  color: var(--preto);
+  border-color: transparent;
+  box-shadow: 0 26px 40px -30px rgba(230, 203, 154, .55);
+}
+.grade .plano-n { color: var(--preto); background: linear-gradient(135deg, #f6e3bd, #d2aa6c); width: 2rem; height: 2rem; border-radius: 50%; display: inline-grid; place-items: center; font-size: 1.1rem; padding-bottom: .1em; }
+.grade .plano-topo { align-items: center; }
+.grade .plano-tipo { color: #4d463c; font-weight: 600; }
+.grade .preco { padding-bottom: 1rem; border-bottom: 1.5px solid rgba(11, 10, 9, .14); }
+.grade .preco-v { font-family: var(--serifa-arroba); }
+.grade .preco-x { color: #8a6730; }
+.grade .plano-lista { color: #3d372f; }
+.grade .plano-lista b { color: var(--preto); font-weight: 600; }
+.grade .plano-lista li::before { background: var(--ouro-2); }
+.hero-valores {
+  justify-self: start;
+  display: inline-flex; align-items: center; gap: .45em;
+  font-size: .95rem; font-weight: 500;
+  padding: .7em 1.15em; border-radius: 999px;
+  border: 1.5px solid var(--ouro); color: var(--ouro);
+  transition: background .3s, color .3s;
+}
+.hero-valores:hover { background: var(--ouro); color: var(--preto); }
+@media (min-width: 900px) { .hero-base { flex-wrap: wrap; grid-auto-flow: unset; display: flex; } .hero-sub { flex-basis: 100%; } }

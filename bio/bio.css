@@ -211,3 +211,11 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   .coluna { padding-top: calc(max(52svh, 360px) - 178px); }
 }
 @media (prefers-reduced-motion: reduce) { .js .capa img { opacity: 1; } }
+
+/* sem pilha no chão: as peças caem e somem, a página termina nos links */
+.bio { min-height: 100svh; }
+.coluna { padding-bottom: 44px; }
+.js .acoes { opacity: 1; }
+.solto--fisica { pointer-events: none; }
+.solto--fisica .peca { cursor: default; }
+.js .solto:not(.solto--fisica) { position: absolute; visibility: hidden; }

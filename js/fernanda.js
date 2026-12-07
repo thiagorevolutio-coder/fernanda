@@ -25,25 +25,6 @@
     }
   });
 
-  /* ---------- copiar o @ ---------- */
-  const copiar = $("#copiar");
-  if (copiar) {
-    copiar.addEventListener("click", async () => {
-      const t = copiar.dataset.texto;
-      let ok = false;
-      try { await navigator.clipboard.writeText(t); ok = true; } catch (e) {
-        const a = document.createElement("textarea");
-        a.value = t; a.style.cssText = "position:fixed;opacity:0";
-        document.body.appendChild(a); a.select();
-        try { ok = document.execCommand("copy"); } catch (e2) { /* sem cópia */ }
-        a.remove();
-      }
-      const antes = "Copiar o @";
-      copiar.textContent = ok ? "Copiado: " + t : t;
-      setTimeout(() => { copiar.textContent = antes; }, 1800);
-    });
-  }
-
   /* ---------- sem GSAP ou com menos movimento: tudo visível e parado ---------- */
   if (!gsap || calmo) {
     raiz.classList.add("pronto");
